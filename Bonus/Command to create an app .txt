@@ -1,0 +1,7 @@
+Build first time : 
+
+pyinstaller --onefile video_dataset_pipeline.py
+
+to Update : 
+
+pyinstaller --onefile -y your_script_name.py
